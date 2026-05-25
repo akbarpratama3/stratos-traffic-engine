@@ -1,0 +1,15 @@
+# 1. MENGABAIKAN FILE RAHASIA (SANGAT PENTING)
+.env
+
+# 2. MENGABAIKAN VIRTUAL ENVIRONMENT & CACHE PYTHON
+venv/
+__pycache__/
+*.pyc
+
+# 3. MENGABAIKAN DATABASE LOKAL (Agar data tes tidak menimpa data produksi di server)
+*.csv
+stratos_db.csv
+stratos_history.csv
+
+# 4. MENGABAIKAN FILE SISTEM MACOS (Karena Anda menggunakan Mac)
+.DS_Store
